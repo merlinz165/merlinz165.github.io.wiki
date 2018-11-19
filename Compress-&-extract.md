@@ -4,7 +4,7 @@ Compress:
 tar -czvf xxx.tar.gz xxx
 ```
 
-Extract
+Extract:
 ```bash
 tar -xzvf xxx.tar.gz
 ```
