@@ -5,7 +5,8 @@
    C-x C-j; C-c C-k
 ```
 
-# Compress & Extract
+# Command Line
+## Compress & Extract
 
 * Compress:
 ```bash
