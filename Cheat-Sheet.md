@@ -1,5 +1,17 @@
 # Emacs
 
 * ansi-term copy & paste
-
+```
    C-x C-j; C-c C-k
+```
+
+# Compress & Extract
+
+* Compress:
+```bash
+tar -czvf xxx.tar.gz xxx
+```
+* Extract:
+```bash
+tar -xzvf xxx.tar.gz
+```
