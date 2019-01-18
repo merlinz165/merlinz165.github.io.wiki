@@ -32,3 +32,17 @@ ln -s /home/source /home/link
 # ln Source Link
 ln /home/source /home/link
 ```
+
+## Diff files & folders
+
+* diff files
+
+``` bash
+diff file-1 file-2
+```
+
+* diff folders
+
+``` bash
+diff -rq folder-1 folder-2
+```
