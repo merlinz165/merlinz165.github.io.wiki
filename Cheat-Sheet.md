@@ -46,3 +46,24 @@ diff file-1 file-2
 ``` bash
 diff -rq folder-1 folder-2
 ```
+
+# Applescript
+
+## Add reminders via command
+
+reference: [stackexchange](https://apple.stackexchange.com/questions/66981/how-can-i-add-reminders-via-the-command-line)
+
+```bash
+#!/usr/bin/env bash                                                                                                               
+# Make a new reminder via terminal script                                                                                         
+# args: remind <title> <date> <time>                                                                                                                                                                                 
+
+osascript - "$1" "$2" "$3" <<END                                                                                                        
+on run argv                                                                                                                       
+    set stringedAll to date (item 2 of argv & " " & item 3 of argv)                                                               
+    tell application "Reminders"                                                                                                  
+        make new reminder with properties {name:item 1 of argv, due date:stringedAll}                                             
+    end tell                                                                                                                      
+end run                                                                                                                           
+END   
+```
