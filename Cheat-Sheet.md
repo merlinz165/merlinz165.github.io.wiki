@@ -57,6 +57,17 @@ diff file-1 file-2
 diff -rq folder-1 folder-2
 ```
 
+
+# Git(&GitHub)
+
+## Configuring a remote for a fork:
+```bash
+git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
+
+# Syncing a fork
+git fetch upstream
+```
+
 # Applescript
 
 ## Add reminders via command
