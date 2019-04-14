@@ -6,6 +6,16 @@
 ```
 
 # Command Line
+
+##  Bash color:
+```bash
+# Bash Color
+export CLICOLOR=1
+export LSCOLORS=gxBxhxDxfxhxhxhxhxcxcx
+export GREP_OPTIONS='--color=auto'
+```
+
+
 ## Compress & Extract
 
 * Compress:
