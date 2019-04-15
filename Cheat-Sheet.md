@@ -66,6 +66,10 @@ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.gi
 
 # Syncing a fork
 git fetch upstream
+
+&&
+
+git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 ```
 
 # Applescript
