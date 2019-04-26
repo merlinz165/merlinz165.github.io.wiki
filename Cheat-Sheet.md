@@ -57,6 +57,11 @@ diff file-1 file-2
 diff -rq folder-1 folder-2
 ```
 
+# Show current shell
+```bash
+echo $0
+```
+
 
 # Git(&GitHub)
 
