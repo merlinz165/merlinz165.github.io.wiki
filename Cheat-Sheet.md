@@ -57,9 +57,14 @@ diff file-1 file-2
 diff -rq folder-1 folder-2
 ```
 
-# Show current shell
+## Show current shell
 ```bash
 echo $0
+```
+
+## date command on macOS
+```bash
+date "+%Y-%m-%d %H:%M:%S %z"
 ```
 
 
