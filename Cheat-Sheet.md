@@ -7,6 +7,12 @@
 
 # Command Line
 
+## Sync folders
+
+```bash
+rsync -aE –delete ~/ <source folder> / “<destination folder>”
+```
+
 ##  Bash color:
 ```bash
 # Bash Color
