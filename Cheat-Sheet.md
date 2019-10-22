@@ -108,3 +108,12 @@ on run argv
 end run                                                                                                                           
 END   
 ```
+
+
+# VirtualBox
+
+## Send file from macOS to guest Linux
+
+```bash
+sudo mount -t vboxsf folder_name path_to_mount_point
+```
